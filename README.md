@@ -9,7 +9,7 @@ pip install -r requirements.txt
 python analyse.py
 ```
 
-La première fois, le script télécharge les données. Ensuite il affiche un tableau et enregistre trois graphiques dans le dossier `images`.
+Les données sont dans `parcoursup.csv`. Si on supprime ce fichier, le script les télécharge à nouveau. Il affiche ensuite un tableau et enregistre trois graphiques dans le dossier `images`.
 
 ## Ce que je calcule
 
